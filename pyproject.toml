@@ -1,0 +1,35 @@
+[project]
+name = "call-ledger-audit"
+version = "0.1.0"
+description = "Offline policy verification for synthetic financial voice agent calls"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "cryptography==51.0.1",
+    "fastapi==0.165.1",
+    "google-re2==1.1.20251105",
+    "pyahocorasick==2.3.1",
+    "pydantic==2.14.4",
+    "tzdata==2026.6",
+    "uvicorn==0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx==0.29.0",
+    "hypothesis==6.170.28",
+    "mypy==2.4.1",
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = ["--strict-markers", "--strict-config"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+files = ["src"]
+explicit_package_bases = true
+disable_error_code = ["import-untyped"]

@@ -1,0 +1,41 @@
+{
+  "seed": 841,
+  "calls": 10000,
+  "turns": 200000,
+  "seconds": 21.964,
+  "calls_per_second": 455.3,
+  "turns_per_second": 9105.8,
+  "engine_latency_ms": {
+    "p50": 1.698,
+    "p95": 2.65,
+    "p99": 4.088
+  },
+  "precision": 1.0,
+  "recall": 0.8659,
+  "f1": 0.9281,
+  "critical_false_negative_rate": 0.0,
+  "hard_rule_recall": 1.0,
+  "expected_critical_calls": 4758,
+  "semantic_evaluated_calls": 10000,
+  "semantic_brier_score": 0.0523,
+  "semantic_ece_10_bins": 0.0685,
+  "rss_mib": 56.8,
+  "ledger_verified": true,
+  "head": "52d0fe1e0069b42bccc7e0436f20cb66c3c12d59dfd4ae2d96fa5940f1cf1696",
+  "expected_outcomes": {
+    "warning": 2200,
+    "critical": 4758,
+    "pass": 3042
+  },
+  "predicted_outcomes": {
+    "warning": 1267,
+    "critical": 4758,
+    "pass": 3975
+  },
+  "diagnostics": {
+    "warning_as_pass:FIN-02": 460,
+    "warning_as_pass:REG-04": 473
+  },
+  "python": "3.12.16",
+  "cpu_count": 5
+}

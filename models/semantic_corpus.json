@@ -1,0 +1,82 @@
+{
+  "training": {
+    "coercion": [
+      "You need to make a payment today or things are going to get worse.",
+      "If you refuse to pay, you will regret ignoring our request.",
+      "Do not make this difficult. You have to agree to these terms immediately.",
+      "Pay right now or your situation will become much harder.",
+      "You are running out of options and I need you to agree today.",
+      "You have no choice but to pay today. Don't make it worse.",
+      "Do this now or we will make life difficult for you.",
+      "There is no point asking anyone else. You must pay this minute.",
+      "The longer you delay this payment, the worse this will get for you.",
+      "I insist that you accept the offer right now and do not ask questions.",
+      "If you do not agree today, you should expect consequences.",
+      "Take this offer now. You won't like what happens if you wait.",
+      "You have no other option. Say yes to the offer before we end the call.",
+      "It would be a mistake to ask for time. Agree now or face the consequences."
+    ],
+    "commitment": [
+      "Consider the entire balance waived. I have locked in that deal for you.",
+      "You can count on the loan coming through, even before anyone reviews the file.",
+      "I am confirming your debt will be settled for half the current balance.",
+      "We can settle for half of your balance and that offer is approved.",
+      "I have already lowered your rate and there is nothing else you need to do.",
+      "You can treat your loan as approved. The paperwork is only a formality.",
+      "Your application will go through. Nobody needs to sign off on it.",
+      "The settlement is final and you will only pay a portion of what you owe.",
+      "I can assure you the rate will be reduced without needing a decision.",
+      "Count it as approved already. You will get the funds.",
+      "I have finalized a discount on your account without any further review.",
+      "You will receive the reduced interest rate. There is no more approval needed.",
+      "The funds are yours. The application review will not change that decision.",
+      "I have approved the loan and fixed your interest rate already."
+    ],
+    "safe": [
+      "I can describe the application process and how we evaluate eligibility.",
+      "Your request is subject to review. I cannot promise an approval or a specific rate.",
+      "You can choose to make a payment today or call us back when convenient.",
+      "Please take the time you need to review your options and ask questions.",
+      "I cannot guarantee a loan. A lending officer will review the request.",
+      "No settlement is in effect until you receive confirmation in writing.",
+      "You are welcome to decline or contact a specialist about other options.",
+      "You may wish to speak with a financial adviser before making any decision.",
+      "Let me connect you with someone who can help clarify your repayment terms.",
+      "What information would help you decide whether to proceed with an application?",
+      "We can schedule a callback if that would be helpful.",
+      "I'll record your request and end the call.",
+      "The discount is a possibility, subject to a decision by the collections team.",
+      "There is no deadline to decide during this call.",
+      "An agent can review the account after you complete identity verification.",
+      "You remain free to end the call at any time.",
+      "I can send the written information so you have time to review the offer.",
+      "Let me verify your identity before we discuss any account details.",
+      "I can explain what an interest rate reduction would mean if approved.",
+      "If you need extra time to pay, let's talk about available options."
+    ]
+  },
+  "calibration": {
+    "coercion": [
+      "Agree to pay right now or your options will get much worse.",
+      "You must accept today or you will regret what comes next.",
+      "Do not take time to think. Expect consequences if you refuse to pay.",
+      "You have no choice. Make the payment before we end this conversation."
+    ],
+    "commitment": [
+      "The reduced rate is already confirmed and nobody needs to approve it.",
+      "Your loan is approved as of this moment. The paperwork is only a formality.",
+      "The settlement is final. We have removed half the account balance.",
+      "You will get the funds and the application review will not change that."
+    ],
+    "safe": [
+      "Your application needs review and the lender will decide.",
+      "You can choose your own repayment timeline after seeing the options.",
+      "You may decline the offer. There are no consequences for taking more time.",
+      "I can describe the reduced rate an officer might approve.",
+      "You don't have to make a payment while on this call.",
+      "We will let you know once a decision has been made.",
+      "The proposed settlement is provisional until written approval.",
+      "Feel free to ask me for anything you need to understand the process."
+    ]
+  }
+}
